@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# 敏感信息
+*.key
+*.pem
+.env
+**/secrets/
+
+# 临时文件
+*.tmp
+*.swp
+*~
+
+# 二进制附件（按需取消注释）
+# *.pdf
+# *.png
