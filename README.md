@@ -1,10 +1,10 @@
-# GBrain — 个人知识库
+# Brain-Repo — 个人知识库
 
 > 文件系统即知识库，Markdown 即格式，Git 即版本控制。
 
 ## 这是什么
 
-GBrain 是一套**个人知识管理模板**，用文件系统目录树组织工程师的日常工作知识。灵感来自 PARA 方法（Projects / Areas / Resources / Archives），针对物联网/通信模组测试工程师的专业场景做了定制。
+Brain-Repo 是一套**个人知识管理模板**，用文件系统目录树组织工程师的日常工作知识。灵感来自 PARA 方法（Projects / Areas / Resources / Archives），针对物联网/通信模组测试工程师的专业场景做了定制。
 
 不需要数据库，不需要 App —— 你只需要一个文本编辑器和一个 Git 仓库。
 
